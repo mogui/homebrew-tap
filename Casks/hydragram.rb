@@ -1,6 +1,6 @@
 cask "hydragram" do
-  version "0.1.0"
-  sha256 "9232a302362f6a4f1473be523d804f25733457481aa9669415150ef4f3d1ec09"
+  version "0.1.1"
+  sha256 "f54a13261d9b556620e2704a6f5272cfe56ce8420a1148eab92175cf50b570e8"
 
   url "https://github.com/mogui/hydragram/releases/download/v#{version}/Hydragram-#{version}.zip"
   name "Hydragram"
